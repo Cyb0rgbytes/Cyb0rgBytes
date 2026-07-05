@@ -1,7 +1,7 @@
 <div align="center">🕶️ CYB0RG NINJA | OMAR CHAN</div>Cyb0rg Cyber Security Ninja ⚡🕶️
 
 
-root@cyberspace:~#
+root@CSEC:~#
 
 Blue Team SOC Analyst | Red Team Penetration Tester 
 
