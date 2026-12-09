@@ -20,6 +20,9 @@
   <img src="./assets/s03-projects.svg" width="100%" alt="03. Projects">
 </p>
 <p align="center">
+  <a href="https://github.com/Cyb0rgbytes/threat-hunting-queries"><img src="./assets/p-hunting.svg" width="100%" alt="threat-hunting-queries: 21 MITRE ATT&CK-mapped threat hunts with IBM QRadar AQL and Elastic KQL, EQL and ES|QL queries."></a>
+</p>
+<p align="center">
   <a href="https://github.com/Cyb0rgbytes/MacAnonymizer"><img src="./assets/p-macanonymizer.svg" width="49%" alt="MacAnonymizer: Linux MAC address changer with random mode, validation and verification."></a>
   <a href="https://github.com/Cyb0rgbytes/NetScanner"><img src="./assets/p-netscanner.svg" width="49%" alt="NetScanner: ARP-based subnet discovery with Scapy and CSV/JSON export."></a>
 </p>
