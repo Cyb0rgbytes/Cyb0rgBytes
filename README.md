@@ -20,11 +20,11 @@
   <img src="./assets/s03-projects.svg" width="100%" alt="03. Projects">
 </p>
 <p align="center">
-  <a href="https://github.com/Cyb0rgbytes/MacAnonymizer"><img src="./assets/p-macanonymizer.svg" width="49%" alt="MacAnonymizer: cross-platform MAC address changer with vendor-OUI randomisation, validation and one-step rollback."></a>
-  <a href="https://github.com/Cyb0rgbytes/NetScanner"><img src="./assets/p-netscanner.svg" width="49%" alt="NetScanner: ARP-based subnet discovery with a colour-coded terminal UI."></a>
+  <a href="https://github.com/Cyb0rgbytes/MacAnonymizer"><img src="./assets/p-macanonymizer.svg" width="49%" alt="MacAnonymizer: Linux MAC address changer with random mode, validation and verification."></a>
+  <a href="https://github.com/Cyb0rgbytes/NetScanner"><img src="./assets/p-netscanner.svg" width="49%" alt="NetScanner: ARP-based subnet discovery with Scapy and CSV/JSON export."></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Cyb0rgbytes/Decipher-Framework"><img src="./assets/p-decipher.svg" width="49%" alt="Decipher-Framework: toolkit for Base64, Caesar, ROT13 and Vigenère."></a>
+  <a href="https://github.com/Cyb0rgbytes/Decipher-Framework"><img src="./assets/p-decipher.svg" width="49%" alt="Decipher-Framework: Caesar, ROT13, Vigenère, Base64 and Morse toolkit."></a>
   <a href="https://cyb0rgbytes.medium.com"><img src="./assets/p-fieldnotes.svg" width="49%" alt="Field Notes: write-ups and walkthroughs on Medium."></a>
 </p>
 
