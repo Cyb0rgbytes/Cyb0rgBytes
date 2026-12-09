@@ -1,94 +1,58 @@
-<div align="center">🕶️ CYB0RG NINJA | OMAR CHAN</div>Cyb0rg Cyber Security Ninja ⚡🕶️
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Omar Chan (Cyb0rgBytes): SOC Analyst, Detection &amp; Response, Offensive Security. Abu Dhabi, UAE.">
+</p>
 
+<p align="center">
+  <img src="./assets/s01-whoami.svg" width="100%" alt="01. Whoami">
+</p>
+<p align="center">
+  <img src="./assets/whoami.svg" width="100%" alt="SOC analyst based in Abu Dhabi, UAE, working in network engineering and cybersecurity since 2018. Defend: alert triage, incident investigation, KQL hunting, EDR and SIEM. Attack: VAPT across infrastructure, network, web and mobile. Compete: CTF competitor and team lead, Hack The Box Hacker rank. Training: SC-200, AZ-500, OSCP, HTB CPTS.">
+</p>
 
-root@CSEC:~#
+<p align="center">
+  <img src="./assets/s02-arsenal.svg" width="100%" alt="02. Arsenal">
+</p>
+<p align="center">
+  <img src="./assets/arsenal.svg" width="100%" alt="Defend: Microsoft Sentinel, KQL, Defender for Endpoint, Entra ID, CrowdStrike Falcon, Cortex XSOAR, Splunk, Wazuh. Attack: Burp Suite, OWASP ZAP, Metasploit, Havoc C2, sqlmap, Nikto, Hashcat, John the Ripper, MobSF, Aircrack-ng. Craft: Python, PowerShell, Bash, Wireshark, Docker, Kali Linux, Network Security.">
+</p>
 
-Blue Team SOC Analyst | Red Team Penetration Tester 
+<p align="center">
+  <img src="./assets/s03-projects.svg" width="100%" alt="03. Projects">
+</p>
+<p align="center">
+  <a href="https://github.com/Cyb0rgbytes/MacAnonymizer"><img src="./assets/p-macanonymizer.svg" width="49%" alt="MacAnonymizer: cross-platform MAC address changer with vendor-OUI randomisation, validation and one-step rollback."></a>
+  <a href="https://github.com/Cyb0rgbytes/NetScanner"><img src="./assets/p-netscanner.svg" width="49%" alt="NetScanner: ARP-based subnet discovery with a colour-coded terminal UI."></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Cyb0rgbytes/Decipher-Framework"><img src="./assets/p-decipher.svg" width="49%" alt="Decipher-Framework: toolkit for Base64, Caesar, ROT13 and Vigenère."></a>
+  <a href="https://cyb0rgbytes.medium.com"><img src="./assets/p-fieldnotes.svg" width="49%" alt="Field Notes: write-ups and walkthroughs on Medium."></a>
+</p>
 
-    "Understanding systems by breaking them, securing them by building better."
+<p align="center">
+  <img src="./assets/s04-victories.svg" width="100%" alt="04. Victories">
+</p>
+<p align="center">
+  <img src="./assets/victories.svg" width="100%" alt="2nd place, Emirates Palace Cyber Week CTF 2019. Top 5, CyberWeek CTF events 2020 to 2022. Top 11, CTF.ae at GITEX. Top 20, IDEX Conference solo CTF.">
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="./assets/s05-training.svg" width="100%" alt="05. Training">
+</p>
+<p align="center">
+  <img src="./assets/training.svg" width="100%" alt="Currently training for SC-200, AZ-500, OSCP and HTB CPTS.">
+</p>
 
-[![Twitter](https://img.shields.io/badge/Twitter-@Cyb0rgBytes-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/Cyb0rgBytes)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Omar_Chan-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omarchanawani/)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Cyb0rgBytes-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Cyb0rgBytes)
-[![HackTheBox](https://img.shields.io/badge/HackTheBox-Cyb0rgBytes-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/users/197607)
-[![GitHub](https://img.shields.io/badge/GitHub-Cyb0rgBytes-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cyb0rgBytes)
+<p align="center">
+  <img src="./assets/s06-connect.svg" width="100%" alt="06. Connect">
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/omarchanawani/"><img src="./assets/b-linkedin.svg" height="40" alt="LinkedIn"></a>
+  <a href="https://cyb0rgbytes.medium.com"><img src="./assets/b-medium.svg" height="40" alt="Medium"></a>
+  <a href="https://app.hackthebox.com/users/197607"><img src="./assets/b-htb.svg" height="40" alt="Hack The Box"></a>
+  <a href="https://tryhackme.com/p/Cyb0rgBytes"><img src="./assets/b-thm.svg" height="40" alt="TryHackMe"></a>
+  <a href="https://twitter.com/Cyb0rgBytes"><img src="./assets/b-x.svg" height="40" alt="X / Twitter"></a>
+</p>
 
-![Visitors](https://komarev.com/ghpvc/?username=Cyb0rgBytes&color=00FF00&style=flat-square)
-![Followers](https://img.shields.io/github/followers/Cyb0rgBytes?color=00FF00&style=flat-square)
-![Stars](https://img.shields.io/github/stars/Cyb0rgBytes?color=00FF00&style=flat-square)
-
-🥷 NINJA PROFILE
-
-    "In the silence of the code, I move. In the chaos of the breach, I strike. I am the shadow between the bits, the guardian at the gateway, the breach in the wall. I do not choose sides - I master both. The system is my dojo, the network my battlefield."
-
-
-<div align="center">
-
-[![Splunk](https://img.shields.io/badge/SPLUNK-Master-000000?style=for-the-badge&logo=splunk&logoColor=white&labelColor=0a0a0f)](https://www.splunk.com)    
-[![CrowdStrike](https://img.shields.io/badge/CROWDSTRIKE-Falcon-FF6B6B?style=for-the-badge&logo=crowdstrike&logoColor=white&labelColor=0a0a0f)](https://www.crowdstrike.com)
-[![Burp_Suite](https://img.shields.io/badge/BURP_SUITE-Professional-FF6B6B?style=for-the-badge&logo=burpsuite&logoColor=white&labelColor=0a0a0f)](https://portswigger.net/burp)
-[![Metasploit](https://img.shields.io/badge/METASPLOIT-Framework-6C5CE7?style=for-the-badge&logo=metasploit&logoColor=white&labelColor=0a0a0f)](https://www.metasploit.com)
-[![Havoc-C2-Framework](https://img.shields.io/badge/HAVOC-C2_Framework-9B59B6?style=for-the-badge&labelColor=0a0a0f)](https://github.com/HavocFramework/Havoc)
-[![WireShark](https://img.shields.io/badge/WIRESHARK-Packet_Ninja-1679A7?style=for-the-badge&logo=wireshark&logoColor=white&labelColor=0a0a0f)](https://www.wireshark.org)
-[![Hashcat](https://img.shields.io/badge/HASHCAT-Password_Cracking-D35400?style=for-the-badge&labelColor=0a0a0f)](https://hashcat.net)
-[![SQLMAP](https://img.shields.io/badge/SQLMAP-Database_Penetration-3498DB?style=for-the-badge&labelColor=0a0a0f)](http://sqlmap.org)
-[![John-the-ripper](https://img.shields.io/badge/JOHN_THE_RIPPER-Cracking_Tool-2C3E50?style=for-the-badge&labelColor=0a0a0f)](https://www.openwall.com/john)
-[![MobSF](https://img.shields.io/badge/MOBSF-Mobile_Security-1ABC9C?style=for-the-badge&logo=mobile&logoColor=white&labelColor=0a0a0f)](https://github.com/MobSF/Mobile-Security-Framework-MobSF)
-[![OWASP-ZAP](https://img.shields.io/badge/OWASP_ZAP-Web_App_Testing-FF3E00?style=for-the-badge&logo=owasp&logoColor=white&labelColor=0a0a0f)](https://www.zaproxy.org)
-[![AIRCRACK-NG](https://img.shields.io/badge/AIRCRACK--NG-Wireless_Audit-2980B9?style=for-the-badge&labelColor=0a0a0f)](https://www.aircrack-ng.org)
-[![NIKTO-Web-Scanner](https://img.shields.io/badge/NIKTO-Web_Scanner-27AE60?style=for-the-badge&labelColor=0a0a0f)](https://github.com/sullo/nikto)
-</div>
-
-<div align="center">
-    
-[![Python](https://img.shields.io/badge/PYTHON-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0a0a0f)](https://python.org)
-[![PowerShell](https://img.shields.io/badge/POWERSHELL-7+-5391FE?style=for-the-badge&logo=powershell&logoColor=white&labelColor=0a0a0f)](https://microsoft.com/powershell)
-[![Bash](https://img.shields.io/badge/BASH-Scripting_Black_Belt-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white&labelColor=0a0a0f)](https://gnu.org/software/bash)
-[![Network Security](https://img.shields.io/badge/NETWORK_SECURITY-Firewall_Jujitsu-00B894?style=for-the-badge&logo=network&logoColor=white&labelColor=0a0a0f)]()
-
-
-<div align="center">
-    
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Cyb0rgBytes&show_icons=true&theme=dark&bg_color=0a0a0f&title_color=00FF00&icon_color=00FF00&text_color=ffffff&hide_border=true&count_private=true&include_all_commits=true&custom_title=CYB0RG_NINJA_STATS)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Cyb0rgBytes&layout=compact&theme=dark&bg_color=0a0a0f&title_color=00FF00&text_color=ffffff&hide_border=true&langs_count=8)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Cyb0rgBytes&theme=dark&background=0a0a0f&stroke=00FF00&fire=00FF00&ring=00FF00&currStreakLabel=00FF00&dates=ffffff)
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=Cyb0rgBytes&theme=onedark&no-frame=true&margin-w=15&margin-h=15&column=7&title=MultiLanguage,Commits,Repositories,Stars,Followers)
-
-</div>
-  
-
-<div align="center">
-
-[![Blog](https://img.shields.io/badge/TECHNICAL_BLOG-Cyber_Ninja_Notes-FF5722?style=for-the-badge&logo=medium&logoColor=white&labelColor=0a0a0f)](https://cyb0rgbytes.medium.com)
-
-
-
-https://github-readme-activity-graph.vercel.app/graph?username=Cyb0rgBytes&theme=react-dark&hide_border=true&area=true&color=00FF00&line=00FF00&point=FFFFFF&bg_color=0a0a0f
-</div>
-
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣤⣤⣤⣤⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⣾⣿⣿⣿⣿⣿⣿⣷⣦⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⣰⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣆⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⢰⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡆⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⣿⣿⣿⡿⠛⠉⠉⠛⠻⣿⣿⣿⣿⣿⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⣿⣿⡟⠀⠀⠀⠀⠀⠀⠈⢻⣿⣿⣿⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⢻⣿⣿⣿⣇⠀⠀⠀⠀⠀⠀⣀⣸⣿⣿⡟⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠈⢿⣿⣿⣿⣷⣤⣤⣤⣤⣾⣿⣿⣿⡿⠁⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠟⠁⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠙⠛⠿⠿⠿⠛⠛⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-
-⚡ "SEEK, PENETRATE, SECURE"
-
-Last profile update: 2025
-Status: Active in the Shadows
-Encryption: Always Enabled
-</div>
-
-
-    
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Seek. Penetrate. Secure.">
+</p>
